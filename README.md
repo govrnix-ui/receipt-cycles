@@ -9,6 +9,6 @@ Microbenchmark and data for "Where the Cycles Go: The CPU Cost of Per-Decision C
   Note: an *empty* `OPENSSL_ia32cap` clears OpenSSL's leaf-1 capability word; the baseline was therefore re-run with the variable unset (`run_baseline.sh`). The affected first runs are kept in `raw/discarded/` and are not used.
 - `src/py_ref.py` — times the Python reference implementation per decision.
 - `raw/` — one CSV per run (per-stage median, p10, p90, mean cycles). `analysis/all_stages.csv` — all runs combined.
-- `analysis/make_figures.py` — reproduces Figures 1 and 2 from `analysis/all_stages.csv`.
+- `analysis/make_figures.py` — reproduces Figures 1–3 from `analysis/all_stages.csv`.
 
 Platform: Intel Xeon @ 2.30 GHz (cloud VM, invariant TSC), OpenSSL 3.0.13, gcc -O2 -march=native, Linux.
